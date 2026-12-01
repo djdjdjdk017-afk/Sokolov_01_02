@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#619BDE</color>
+    <color name="button">#54E18D</color>
+    <color name="tvRes">#000000</color>
+</resources>

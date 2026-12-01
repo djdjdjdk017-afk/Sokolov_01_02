@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Геометрический калькулятор</string>
+    <string name="title">Геометрические фигуры</string>
+    <string name="start">Начать</string>
+    <string name="input">Введите данные для рассчета</string>
+    <string name="calculate">Выполнить рассчет</string>
+    <string name="resultTitle">Результат вычислений</string>
+    <string name="tvShN">Название фигуры</string>
+    <string name="result">РЕЗУЛЬТАТ</string>
+</resources>
